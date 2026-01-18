@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizz JavaScript</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        label {
+            color: black;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html">Accueil</a>
+            <a href="parcours.html">Academique</a>
+            <a href="competences.html">Compétences</a>
+            <a href="satges.html">Stages</a>
+            <a href="manifestations.html">Evenement</a>
+            <a href="matieres.html">Matieres</a>
+            <a href="passion.html">Passions</a>
+            <a href="quizz.html">Quizz</a>
+            <a href="contact.html">Contact</a>
+            <a href="iit.html">IIT</a>
+        </nav>
+    </header>
+
+    <h1>Quizz JavaScript</h1>
+
+    <form id="quizForm">
+        <p>Q1 : Où peut-on écrire du code JavaScript ?</p>
+        <input type="radio" name="q1" id="Dans des fichiers externes, dans l'entête et dans le corps HTML"
+            value="Dans des fichiers externes, dans l'entête et dans le corps HTML">
+        <label for="Dans des fichiers externes, dans l'entête et dans le corps HTML">Dans des fichiers externes, dans
+            l'entête et dans le corps HTML</label><br>
+        <input type="radio" name="q1" id="Uniquement dans des fichiers externes .js"
+            value="Uniquement dans des fichiers externes .js">
+        <label for="Uniquement dans des fichiers externes .js">Uniquement dans des fichiers externes .js</label><br>
+        <input type="radio" name="q1" id="Uniquement dans l'entête HTML" value="Uniquement dans l'entête HTML">
+        <label for="Uniquement dans l'entête HTML">Uniquement dans l'entête HTML</label><br>
+        <input type="radio" name="q1" id="Uniquement dans le corps HTML" value="Uniquement dans le corps HTML">
+        <label for="Uniquement dans le corps HTML">Uniquement dans le corps HTML</label><br>
+
+        <p>Q2 : Quel opérateur vérifie l'inégalité en valeur et en type ?</p>
+        <input type="radio" name="q2" id="&lt;&gt;" value="&lt;&gt;">
+        <label for="&lt;&gt;">&lt;&gt;</label><br>
+        <input type="radio" name="q2" id="!==" value="!==">
+        <label for="!==">!==</label><br>
+        <input type="radio" name="q2" id="!=" value="!=">
+        <label for="!=">!=</label><br>
+        <input type="radio" name="q2" id="not==" value="not==">
+        <label for="not==">not==</label><br>
+
+        <p>Q3 : Quel type de typage utilise JavaScript ?</p>
+        <input type="radio" name="q3" id="Typage fort" value="Typage fort">
+        <label for="Typage fort">Typage fort</label><br>
+        <input type="radio" name="q3" id="Typage dynamique" value="Typage dynamique">
+        <label for="Typage dynamique">Typage dynamique</label><br>
+        <input type="radio" name="q3" id="Pas de typage" value="Pas de typage">
+        <label for="Pas de typage">Pas de typage</label><br>
+        <input type="radio" name="q3" id="Typage statique" value="Typage statique">
+        <label for="Typage statique">Typage statique</label><br>
+
+        <p>Q4 : Quel mot-clé termine chaque case dans un switch ?</p>
+        <input type="radio" name="q4" id="exit" value="exit">
+        <label for="exit">exit</label><br>
+        <input type="radio" name="q4" id="end" value="end">
+        <label for="end">end</label><br>
+        <input type="radio" name="q4" id="break" value="break">
+        <label for="break">break</label><br>
+        <input type="radio" name="q4" id="stop" value="stop">
+        <label for="stop">stop</label><br>
+
+        <p>Q5 : Quelle méthode convertit un nombre en chaîne de caractères ?</p>
+        <input type="radio" name="q5" id="toString()" value="toString()">
+        <label for="toString()">toString()</label><br>
+        <input type="radio" name="q5" id="toText()" value="toText()">
+        <label for="toText()">toText()</label><br>
+        <input type="radio" name="q5" id="string()" value="string()">
+        <label for="string()">string()</label><br>
+        <input type="radio" name="q5" id="convertString()" value="convertString()">
+        <label for="convertString()">convertString()</label><br>
+
+        <p>Q6 : Comment accède-t-on à la propriété "nom" d'un objet "personne" ?</p>
+        <input type="radio" name="q6" id="personne[nom]" value="personne[nom]">
+        <label for="personne[nom]">personne[nom]</label><br>
+        <input type="radio" name="q6" id="personne->nom" value="personne->nom">
+        <label for="personne->nom">personne->nom</label><br>
+        <input type="radio" name="q6" id="personne('nom')" value="personne('nom')">
+        <label for="personne('nom')">personne('nom')</label><br>
+        <input type="radio" name="q6" id="personne.nom" value="personne.nom">
+        <label for="personne.nom">personne.nom</label><br>
+
+        <p>Q7 : Que retourne typeof pour une variable avec la valeur null ?</p>
+        <input type="radio" name="q7" id="string" value="string">
+        <label for="string">string</label><br>
+        <input type="radio" name="q7" id="undefined" value="undefined">
+        <label for="undefined">undefined</label><br>
+        <input type="radio" name="q7" id="null" value="null">
+        <label for="null">null</label><br>
+        <input type="radio" name="q7" id="object" value="object">
+        <label for="object">object</label><br>
+
+        <p>Q8 : Quelle méthode permet d'accéder à un élément par son ID ?</p>
+        <input type="radio" name="q8" id="getElementByID()" value="getElementByID()">
+        <label for="getElementByID()">getElementByID()</label><br>
+        <input type="radio" name="q8" id="selectElement()" value="selectElement()">
+        <label for="selectElement()">selectElement()</label><br>
+        <input type="radio" name="q8" id="findElementById()" value="findElementById()">
+        <label for="findElementById()">findElementById()</label><br>
+        <input type="radio" name="q8" id="getElementById()" value="getElementById()">
+        <label for="getElementById()">getElementById()</label><br>
+
+        <p>Q9 : Où déclare-t-on une variable pour qu'elle soit globale ?</p>
+        <input type="radio" name="q9" id="Dans un fichier séparé" value="Dans un fichier séparé">
+        <label for="Dans un fichier séparé">Dans un fichier séparé</label><br>
+        <input type="radio" name="q9" id="Dans une fonction" value="Dans une fonction">
+        <label for="Dans une fonction">Dans une fonction</label><br>
+        <input type="radio" name="q9" id="En dehors de toute fonction" value="En dehors de toute fonction">
+        <label for="En dehors de toute fonction">En dehors de toute fonction</label><br>
+        <input type="radio" name="q9" id="Dans la balise head" value="Dans la balise head">
+        <label for="Dans la balise head">Dans la balise head</label><br>
+
+        <p>Q10 : Quel mot-clé permet de sortir immédiatement d'une boucle ?</p>
+        <input type="radio" name="q10" id="exit2" value="exit">
+        <label for="exit2">exit</label><br>
+        <input type="radio" name="q10" id="return" value="return">
+        <label for="return">return</label><br>
+        <input type="radio" name="q10" id="stop2" value="stop">
+        <label for="stop2">stop</label><br>
+        <input type="radio" name="q10" id="break2" value="break">
+        <label for="break2">break</label><br>
+
+        <p>Q11 : Quel événement se déclenche lors d'un clic de souris ?</p>
+        <input type="radio" name="q11" id="onmouseover" value="onmouseover">
+        <label for="onmouseover">onmouseover</label><br>
+        <input type="radio" name="q11" id="onload" value="onload">
+        <label for="onload">onload</label><br>
+        <input type="radio" name="q11" id="onchange" value="onchange">
+        <label for="onchange">onchange</label><br>
+        <input type="radio" name="q11" id="onclick" value="onclick">
+        <label for="onclick">onclick</label><br>
+
+        <br>
+        <input type="submit" value="submit" onclick="return checkQuiz()">
+    </form>
+
+    <script>
+        function checkQuiz() {
+            let score = 0;
+            let correctAnswers = [];
+
+            if (document.getElementById("Dans des fichiers externes, dans l'entête et dans le corps HTML").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q1: Dans des fichiers externes, dans l'entête et dans le corps HTML");
+            }
+
+            if (document.getElementById("!==").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q2: !==");
+            }
+
+            if (document.getElementById("Typage dynamique").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q3: Typage dynamique");
+            }
+
+            if (document.getElementById("break").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q4: break");
+            }
+
+            if (document.getElementById("toString()").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q5: toString()");
+            }
+
+            if (document.getElementById("personne.nom").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q6: personne.nom");
+            }
+
+            if (document.getElementById("object").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q7: object");
+            }
+
+            if (document.getElementById("getElementById()").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q8: getElementById()");
+            }
+
+            if (document.getElementById("En dehors de toute fonction").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q9: En dehors de toute fonction");
+            }
+
+            if (document.getElementById("break2").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q10: break");
+            }
+
+            if (document.getElementById("onclick").checked) {
+                score++;
+            } else {
+                correctAnswers.push("Q11: onclick");
+            }
+
+            let message = `Score: ${score} / 11\n\n`;
+            if (correctAnswers.length > 0) {
+                message += "Réponses correctes:\n" + correctAnswers.join("\n");
+            } else {
+                message += "Parfait! Toutes les réponses sont correctes!";
+            }
+
+            alert(message);
+
+            return false;
+        }
+    </script>
+
+</body>
+
+</html>
